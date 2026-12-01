@@ -1,6 +1,6 @@
 # Paidikondala Veera Babu — Portfolio
 
-> Personal portfolio showcasing my experience, skills, projects, and practical work in Cloud, DevOps, and Infrastructure Automation.
+> Personal portfolio showcasing my experience in Healthcare Payment Integrity, operational analytics, and upcoming Data Analytics projects.
 
 🌐 **Live Portfolio:** https://veerababu-portfolio-gamma.vercel.app/
 
@@ -8,148 +8,52 @@
 
 ## 👨‍💻 About Me
 
-I am a Software Engineer with a strong interest in Cloud Computing, DevOps, Infrastructure Automation, and modern application deployment.
+I am a Claim Associate at **Optum (UnitedHealth Group)** with **2+ years of hands-on experience** in US Healthcare Payment Integrity and Claims Analysis, transitioning into a **Data Analyst** .
 
-I enjoy building practical projects using AWS, Docker, Kubernetes, Terraform, Jenkins, GitHub Actions, and Linux.
-
-This portfolio highlights my technical skills, professional experience, and hands-on projects.
+Recognized with **10 UnitedHealth Group Bravo! Diamond Awards (2024–2026)**—including honors for **118.86% operational efficiency**, **100% internal & external quality**, and **2x Bright Idea** rule-logic improvements—I focus on turning complex claims data and operational metrics into accurate, actionable insights.
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Analytics & Technical Toolkit
 
-### Programming
-- Python
-- SQL
+### Data Analysis & Spreadsheets
+- Microsoft Excel (XLOOKUP, INDEX/MATCH, Pivot Tables, Power Query, KPI Tracking)
+- Data Cleaning & Validation
+- Root Cause Analysis
 
-### Cloud & Infrastructure
-- AWS
-- Amazon EC2
-- Amazon S3
-- Amazon VPC
-- IAM
-- CloudFront
-- Route 53
-- Load Balancing
+### Databases & Querying
+- SQL (Joins, Aggregations, CTEs, Window Functions)
 
-### DevOps & CI/CD
-- Git
-- GitHub
-- Jenkins
-- GitHub Actions
-- Maven
-- SonarQube
-- Nexus
-- Tomcat
+### Data Visualization & BI
+- Microsoft Power BI (DAX, Interactive Dashboards, Data Storytelling)
 
-### Containers & Infrastructure as Code
-- Docker
-- Kubernetes
-- Terraform
-
-### Operating Systems
-- Linux
-- Ubuntu
-- Shell Commands
+### Programming & Tools
+- Python (Pandas, NumPy, Matplotlib)
+- Git & GitHub
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Portfolio Projects & Roadmap (Target: May 2027)
 
-### 1. AWS E-Commerce Platform
+### 1. Healthcare Claims & Denial KPI Dashboard *(In Progress — Excel & Power BI)*
+Interactive operational dashboard analyzing claim edit patterns, turnaround times (TAT), and false-positive trends using synthetic healthcare claims data.
 
-A cloud-based e-commerce platform designed using scalable AWS services with secure authentication, API integration, containerized workloads, and managed databases.
+### 2. Payment Integrity Claims Audit & Anomaly Queries *(Planned — SQL)*
+SQL analysis project using joins, CTEs, and window functions to detect duplicate claims, provider billing outliers, and edit-rule hit rates.
 
-**Technologies:**
-
-`AWS` `S3` `CloudFront` `Cognito` `API Gateway` `ECS` `Fargate` `DynamoDB` `RDS` `SNS` `SQS`
-
-🔗 **Repository:**  
-https://github.com/VeeraBabu-Devops/aws-ecommerce-platform
-
----
-
-### 2. LMS Deployment on AWS
-
-A three-tier Learning Management System deployed on AWS using separate application layers and containerized deployment.
-
-**Technologies:**
-
-`AWS` `EC2` `Docker` `React` `Node.js` `PostgreSQL` `Linux`
-
-🔗 **Repository:**  
-https://github.com/VeeraBabu-Devops/LMS-Deployment-AWS
-
----
-
-### 3. Jenkins CI/CD Automation
-
-An automated CI/CD pipeline for application build, testing, code analysis, artifact management, and deployment.
-
-**Technologies:**
-
-`Jenkins` `Git` `GitHub` `Maven` `SonarQube` `Nexus` `Tomcat`
-
-🔗 **Repository:**  
-https://github.com/VeeraBabu-Devops/Jenkins-CICD-Pipeline
-
----
-
-## ✨ Portfolio Features
-
-- Responsive design for desktop, tablet, and mobile
-- Professional dark-themed UI
-- About Me section
-- Professional Experience
-- Technical Skills
-- Featured Projects
-- GitHub project links
-- Resume download
-- Contact section
-- Mobile navigation menu
-- Responsive project and skill cards
+### 3. Claims Data Exploratory Analysis (EDA) *(Planned — Python)*
+End-to-end data cleaning, statistical profiling, and visual trend analysis of healthcare claim volumes using Pandas and Matplotlib.
 
 ---
 
 ## ⚙️ Built With
 
-- React.js
-- Vite
-- Tailwind CSS
-- JavaScript
-- HTML5
-- CSS3
+- React.js, Vite, Tailwind CSS, JavaScript
 
 ---
 
-## 📁 Project Structure
+## 📫 Connect With Me
 
-```text
-veerababu-portfolio/
-│
-├── public/
-│   ├── profile.png
-│   ├── resume.pdf
-│   └── ...
-│
-├── src/
-│   ├── components/
-│   │   ├── About.jsx
-│   │   ├── Certifications.jsx
-│   │   ├── Contact.jsx
-│   │   ├── Experience.jsx
-│   │   ├── Footer.jsx
-│   │   ├── Hero.jsx
-│   │   ├── Navbar.jsx
-│   │   ├── Projects.jsx
-│   │   └── Skills.jsx
-│   │
-│   ├── App.jsx
-│   ├── index.css
-│   └── main.jsx
-│
-├── .gitignore
-├── package.json
-├── package-lock.json
-├── README.md
-└── vite.config.js
+- **LinkedIn:** https://www.linkedin.com/in/veerababu-data-analyst
+- **GitHub:** https://github.com/VeeraBabu-Data-Analyst
+- **Email:** veerababupai@gmail.com
