@@ -10,7 +10,7 @@ import Footer from "./components/Footer";
 
 function App() {
   return (
-    <>
+    <div className="bg-slate-950 min-h-screen text-white">
       <Navbar />
       <Hero />
       <About />
