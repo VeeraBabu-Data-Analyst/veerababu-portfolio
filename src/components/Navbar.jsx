@@ -6,7 +6,8 @@ const Navbar = () => {
   const navItems = [
     { name: "Home", href: "#home" },
     { name: "About", href: "#about" },
-    { name: "Experience", href: "#experience" }
+    { name: "Experience", href: "#experience" },
+    { name: "Education", href: "#education" },
     { name: "Skills", href: "#skills" },
     { name: "Projects", href: "#projects" },
     { name: "Contact", href: "#contact" },
@@ -14,33 +15,33 @@ const Navbar = () => {
 
   return (
     <nav className="sticky top-0 w-full h-16 z-50 bg-slate-950 border-b border-slate-800">
-      <div className="max-w-7xl mx-auto px-6 md:px-12 lg:px-20">
+      <div className="max-w-7xl mx-auto px-6 md:px-12 lg:px-20 h-full">
         <div className="flex items-center justify-between h-full">
 
           {/* Logo */}
-<a
-  href="#home"
-  className="font-bold text-white whitespace-nowrap"
-  onClick={() => setIsOpen(false)}
->
-  {/* Desktop */}
-  <span className="hidden md:inline text-2xl">
-    Paidikondala Veera<span className="text-cyan-400"> Babu</span>
-  </span>
+          <a
+            href="#home"
+            className="font-bold text-white whitespace-nowrap"
+            onClick={() => setIsOpen(false)}
+          >
+            {/* Desktop */}
+            <span className="hidden md:inline text-2xl">
+              Paidikondala Veera<span className="text-cyan-400"> Babu</span>
+            </span>
 
-  {/* Mobile */}
-  <span className="md:hidden text-2xl">
-    Veera<span className="text-cyan-400">Babu</span>
-  </span>
-</a>
+            {/* Mobile */}
+            <span className="md:hidden text-2xl">
+              Veera<span className="text-cyan-400">Babu</span>
+            </span>
+          </a>
 
           {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center gap-10">
+          <div className="hidden md:flex items-center gap-6 lg:gap-8">
             {navItems.map((item) => (
               <a
                 key={item.name}
                 href={item.href}
-                className="text-slate-300 hover:text-cyan-400 transition-colors duration-200"
+                className="text-slate-300 hover:text-cyan-400 transition-colors duration-200 text-sm lg:text-base"
               >
                 {item.name}
               </a>
@@ -67,7 +68,6 @@ const Navbar = () => {
           </button>
         </div>
 
-        
         {/* Mobile Navigation */}
         {isOpen && (
           <div className="fixed top-16 left-0 w-full h-[calc(100vh-4rem)] bg-slate-950 z-40 overflow-y-auto md:hidden">
