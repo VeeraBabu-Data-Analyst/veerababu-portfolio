@@ -17,8 +17,8 @@ const Contact = () => {
           </h2>
 
           <p className="text-slate-400 max-w-2xl mx-auto mt-5 text-lg">
-            I'm always open to discussing software engineering opportunities,
-            cloud projects, DevOps, and technology.
+            Open to connecting with professionals, mentors, and recruiters in
+            Data Analytics, Business Analysis, and Healthcare Operations.
           </p>
         </div>
 
@@ -33,8 +33,8 @@ const Contact = () => {
             </h3>
 
             <p className="text-slate-400 leading-7 mb-8">
-              If you would like to connect with me regarding a job opportunity,
-              project, or professional discussion, feel free to reach out.
+              If you would like to connect regarding Data Analyst opportunities,
+              healthcare analytics projects, or professional collaboration, feel free to reach out.
             </p>
 
             {/* Email */}
@@ -44,10 +44,10 @@ const Contact = () => {
               </p>
 
               <a
-                href="mailto:pveerababudevops@gmail.com"
+                href="mailto:veerababupai@gmail.com"
                 className="text-white hover:text-cyan-400 transition"
               >
-                pveerababudevops@gmail.com
+                veerababupai@gmail.com
               </a>
             </div>
 
@@ -65,11 +65,11 @@ const Contact = () => {
             {/* Availability */}
             <div>
               <p className="text-cyan-400 text-sm font-semibold uppercase tracking-wide">
-                Availability
+                Target Role
               </p>
 
               <p className="text-white">
-                Open to Software Engineering Opportunities
+                Data Analyst / Healthcare Data Analyst
               </p>
             </div>
 
@@ -84,7 +84,7 @@ const Contact = () => {
 
             {/* LinkedIn */}
             <a
-              href="https://www.linkedin.com/in/veera-babu-devops/"
+              href="https://www.linkedin.com/in/veerababu-data-analyst/"
               target="_blank"
               rel="noopener noreferrer"
               className="block border border-slate-700 rounded-xl p-5 mb-4 hover:border-cyan-400 hover:bg-slate-800 transition"
@@ -100,7 +100,7 @@ const Contact = () => {
 
             {/* GitHub */}
             <a
-              href="https://github.com/VeeraBabu-Devops"
+              href="https://github.com/VeeraBabu-Data-Analyst"
               target="_blank"
               rel="noopener noreferrer"
               className="block border border-slate-700 rounded-xl p-5 mb-4 hover:border-cyan-400 hover:bg-slate-800 transition"
@@ -110,7 +110,7 @@ const Contact = () => {
               </p>
 
               <p className="text-slate-300 mt-1">
-                Explore my projects and code →
+                Explore my analytics repositories →
               </p>
             </a>
 
