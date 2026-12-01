@@ -1,53 +1,58 @@
 const Skills = () => {
   const skillGroups = [
     {
-      title: "Programming",
-      icon: "💻",
-      skills: ["Python", "SQL"]
-    },
-    {
-      title: "Cloud & Infrastructure",
-      icon: "☁️",
+      title: "Data Analysis & Spreadsheets",
+      icon: "📊",
       skills: [
-        "AWS",
-        "EC2",
-        "S3",
-        "VPC",
-        "IAM",
-        "CloudFront",
-        "Route 53",
-        "Load Balancing"
+        "Microsoft Excel",
+        "XLOOKUP & INDEX/MATCH",
+        "Pivot Tables",
+        "Power Query",
+        "Data Cleaning",
+        "KPI Reporting"
       ]
     },
     {
-      title: "DevOps & CI/CD",
-      icon: "⚙️",
+      title: "Databases & Querying",
+      icon: "🗄️",
       skills: [
+        "SQL",
+        "Joins & Subqueries",
+        "CTEs",
+        "Window Functions",
+        "Data Validation"
+      ]
+    },
+    {
+      title: "Business Intelligence & Viz",
+      icon: "📈",
+      skills: [
+        "Microsoft Power BI",
+        "DAX",
+        "Interactive Dashboards",
+        "Data Storytelling"
+      ]
+    },
+    {
+      title: "Programming & Libraries",
+      icon: "🐍",
+      skills: [
+        "Python",
+        "Pandas",
+        "NumPy",
+        "Matplotlib",
+        "Exploratory Data Analysis"
+      ]
+    },
+    {
+      title: "Domain & Tools",
+      icon: "🏥",
+      skills: [
+        "Healthcare Payment Integrity",
+        "Claims Analysis",
+        "Root Cause Analysis",
         "Git",
-        "GitHub",
-        "Jenkins",
-        "GitHub Actions",
-        "Maven",
-        "SonarQube",
-        "Nexus"
-      ]
-    },
-    {
-      title: "Containers & IaC",
-      icon: "🚀",
-      skills: [
-        "Docker",
-        "Kubernetes",
-        "Terraform"
-      ]
-    },
-    {
-      title: "Operating Systems",
-      icon: "🐧",
-      skills: [
-        "Linux",
-        "Ubuntu",
-        "Shell Commands"
+        "GitHub"
       ]
     }
   ];
@@ -66,12 +71,12 @@ const Skills = () => {
           </p>
 
           <h2 className="text-4xl md:text-5xl font-bold text-white mt-3">
-            Technical Expertise
+            Analytics &amp; Technical Toolkit
           </h2>
 
           <p className="text-slate-400 max-w-2xl mx-auto mt-5 text-lg">
-            Technologies and tools I use for software development,
-            cloud infrastructure, automation, and deployment.
+            Tools and domain skills I use for claims analysis, data cleaning,
+            reporting, and business intelligence.
           </p>
         </div>
 
