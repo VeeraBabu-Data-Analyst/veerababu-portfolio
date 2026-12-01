@@ -1,58 +1,52 @@
 const Projects = () => {
   const projects = [
     {
-      title: "Cloud-Native Microservices",
+      status: "IN PROGRESS • EXCEL & POWER BI",
+      title: "Healthcare Claims & Denial KPI Dashboard",
       description:
-        "A cloud-based e-commerce platform designed with scalable AWS services, secure authentication, API integration, containerized workloads, and managed databases.",
+        "Interactive operational dashboard analyzing synthetic healthcare claim edit patterns, turnaround times (TAT), and false-positive trends to surface actionable process improvements.",
       technologies: [
-        "AWS",
-        "S3",
-        "CloudFront",
-        "Cognito",
-        "API Gateway",
-        "ECS",
-        "Fargate",
-        "DynamoDB",
-        "RDS",
-        "SNS",
-        "SQS",
+        "Microsoft Excel",
+        "Power Query",
+        "Pivot Tables",
+        "Power BI",
+        "DAX",
+        "Healthcare Analytics",
       ],
       github:
-        "https://github.com/VeeraBabu-Devops/aws-ecommerce-platform",
+        "https://github.com/VeeraBabu-Data-Analyst",
     },
 
     {
-      title: "Three-Tier Web Application Deployment",
+      status: "ROADMAP • SQL",
+      title: "Payment Integrity Claims Audit & Anomaly Queries",
       description:
-        "Designed and deployed a three-tier LMS application on AWS using EC2, Docker, React, Node.js, and PostgreSQL, with separate application layers and Linux-based deployment.",
+        "SQL analytics project using joins, CTEs, and window functions on public/synthetic claims datasets to detect duplicate billing, provider outliers, and edit-rule hit rates.",
       technologies: [
-        "AWS",
-        "EC2",
-        "Docker",
-        "React",
-        "Node.js",
-        "PostgreSQL",
-        "Linux",
+        "SQL",
+        "CTEs",
+        "Window Functions",
+        "Data Cleaning",
+        "Root Cause Analysis",
       ],
       github:
-        "https://github.com/VeeraBabu-Devops/LMS-Deployment-AWS",
+        "https://github.com/VeeraBabu-Data-Analyst",
     },
 
     {
-      title: "Jenkins CI/CD Automation",
+      status: "ROADMAP • PYTHON",
+      title: "Healthcare Claims Exploratory Data Analysis",
       description:
-        "Built an automated CI/CD pipeline for application build, testing, code analysis, artifact management, and deployment using Jenkins and modern DevOps tools.",
+        "End-to-end data cleaning, statistical profiling, and visual trend analysis of healthcare claim volumes and rejection categories using Python data libraries.",
       technologies: [
-        "Jenkins",
-        "Git",
-        "GitHub",
-        "Maven",
-        "SonarQube",
-        "Nexus",
-        "Tomcat",
+        "Python",
+        "Pandas",
+        "NumPy",
+        "Matplotlib",
+        "EDA",
       ],
       github:
-        "https://github.com/VeeraBabu-Devops/Jenkins-CICD-Pipeline",
+        "https://github.com/VeeraBabu-Data-Analyst",
     },
   ];
 
@@ -66,22 +60,21 @@ const Projects = () => {
         {/* Section Heading */}
         <div className="text-center mb-16">
           <p className="text-cyan-400 font-semibold tracking-widest uppercase">
-            Projects
+            Portfolio &amp; Roadmap
           </p>
 
           <h2 className="text-4xl md:text-5xl font-bold text-white mt-3">
-            Featured Projects
+            Data Analytics Projects
           </h2>
 
           <p className="text-slate-400 max-w-2xl mx-auto mt-5 text-lg leading-8">
-            Practical projects demonstrating my experience with cloud,
-            automation, CI/CD, infrastructure, and application deployment.
+            Domain-focused analytics projects in Excel, SQL, Power BI, and Python
+            building toward my May 2027 Data Analyst transition.
           </p>
         </div>
 
         {/* Project Cards */}
-        <div className="grid w-full max-w-full grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"
-         >
+        <div className="grid w-full max-w-full grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {projects.map((project, index) => (
             <div
               key={index}
@@ -92,9 +85,9 @@ const Projects = () => {
                          flex flex-col"
             >
 
-              {/* Project Number */}
-              <div className="text-cyan-400 text-sm font-semibold mb-4">
-                PROJECT {String(index + 1).padStart(2, "0")}
+              {/* Project Status */}
+              <div className="text-cyan-400 text-xs font-semibold tracking-wider mb-4">
+                {project.status}
               </div>
 
               {/* Title */}
