@@ -2,7 +2,7 @@ const Hero = () => {
   return (
     <section
       id="home"
-           className="scroll-mt-16 pt-12 pb-8 px-6 md:px-12 lg:px-20 bg-slate-950"   
+      className="scroll-mt-16 pt-12 pb-8 px-6 md:px-12 lg:px-20 bg-slate-950"
     >
       <div className="max-w-7xl mx-auto w-full">
 
@@ -23,16 +23,15 @@ const Hero = () => {
             </h1>
 
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-white mt-4">
-              Software Engineer
+              Claim Associate | Aspiring Data Analyst
             </h2>
 
             <p className="text-slate-400 text-lg md:text-xl mt-3">
-              Cloud | DevOps | Infrastructure Automation
+              Healthcare Payment Integrity • Claims Analysis • Data Analytics
             </p>
 
             <p className="text-slate-300 text-base md:text-lg mt-3 leading-relaxed">
-              AWS • Terraform • Kubernetes • Docker • Jenkins •
-              GitHub Actions • Linux • Python
+              Microsoft Excel • SQL • Power BI • Python • Root Cause Analysis • KPI Reporting
             </p>
 
             {/* Buttons */}
@@ -42,7 +41,7 @@ const Hero = () => {
                 href="#projects"
                 className="px-5 py-2.5 rounded-lg bg-cyan-400 text-slate-950 font-semibold hover:bg-cyan-300 transition"
               >
-                Explore My Work
+                Explore Projects & Roadmap
               </a>
 
               <a
@@ -66,7 +65,7 @@ const Hero = () => {
 
               <img
                 src="/profile.png"
-                alt="Veera Babu"
+                alt="Paidikondala Veera Babu"
                 className="
                   relative
                   w-64 h-64
