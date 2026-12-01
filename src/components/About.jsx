@@ -10,19 +10,20 @@ function About() {
           </p>
 
           <h2 className="text-4xl md:text-5xl font-bold mb-6">
-            Building reliable cloud infrastructure
+            Turning healthcare claims data into actionable insights
           </h2>
 
           <p className="text-lg text-slate-300 leading-relaxed mb-6">
-            I'm Veera Babu, a Cloud and DevOps professional focused on
-            AWS infrastructure, automation, CI/CD, containerization,
-            and Infrastructure as Code.
+            I'm Paidikondala Veera Babu, a Claim Associate at Optum (UnitedHealth Group)
+            with 2+ years of hands-on experience in US Healthcare Payment Integrity (PI)
+            and Claims Analysis, transitioning into a Data Analyst role by May 2027.
           </p>
 
           <p className="text-lg text-slate-400 leading-relaxed">
-            I enjoy designing scalable cloud environments, automating
-            deployments, and improving application reliability using
-            modern DevOps practices.
+            Recognized with 10 UnitedHealth Group Bravo! Diamond Awards (2024–2026) —
+            including honors for 118.86% operational efficiency, 100% internal &amp; external
+            quality, and 2x Bright Idea process improvements — I combine domain expertise
+            with Microsoft Excel, SQL, Power BI, and Python to solve operational problems.
           </p>
 
         </div>
@@ -31,31 +32,31 @@ function About() {
 
           <div className="p-6 rounded-2xl bg-slate-900 border border-slate-800">
             <h3 className="text-xl font-semibold mb-3 text-white">
-              ☁️ Cloud
+              🏥 Payment Integrity
             </h3>
             <p className="text-slate-400">
-              AWS infrastructure, networking, security, compute,
-              storage, and cloud-native services.
+              US Healthcare claims analysis, edit-rule validation, false-positive
+              reduction, and daily Work-in-Progress (WIP) tracking.
             </p>
           </div>
 
           <div className="p-6 rounded-2xl bg-slate-900 border border-slate-800">
             <h3 className="text-xl font-semibold mb-3 text-white">
-              ⚙️ DevOps
+              📊 Data Analytics
             </h3>
             <p className="text-slate-400">
-              CI/CD automation using Jenkins, GitHub Actions,
-              Docker, Git, and modern deployment practices.
+              Data cleaning, KPI reporting, and dashboard storytelling using
+              Microsoft Excel, SQL, Power BI, and Python.
             </p>
           </div>
 
           <div className="p-6 rounded-2xl bg-slate-900 border border-slate-800">
             <h3 className="text-xl font-semibold mb-3 text-white">
-              🏗️ Infrastructure
+              🏆 Proven Execution
             </h3>
             <p className="text-slate-400">
-              Infrastructure as Code using Terraform with
-              scalable and reusable AWS configurations.
+              10x Bravo! Diamond Awardee with 118.86% efficiency, 100% quality
+              compliance, and frontline root-cause process improvements.
             </p>
           </div>
 
