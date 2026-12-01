@@ -16,7 +16,7 @@ function About() {
           <p className="text-lg text-slate-300 leading-relaxed mb-6">
             I'm Paidikondala Veera Babu, a Claim Associate at Optum (UnitedHealth Group)
             with 2+ years of hands-on experience in US Healthcare Payment Integrity (PI)
-            and Claims Analysis, transitioning into a Data Analyst role by May 2027.
+            and Claims Analysis, transitioning into a Data Analyst.
           </p>
 
           <p className="text-lg text-slate-400 leading-relaxed">
