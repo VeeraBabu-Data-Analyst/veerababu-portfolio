@@ -15,6 +15,7 @@ function App() {
       <Hero />
       <About />
       <Experience />
+      <Education />
       <Skills />
       <Projects />
       <Contact />
