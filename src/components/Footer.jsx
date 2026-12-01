@@ -12,51 +12,28 @@ const Footer = () => {
             </h3>
 
             <p className="text-slate-400 text-sm mt-2">
-              Software Engineer
+              Claim Associate | Aspiring Data Analyst
             </p>
           </div>
 
           {/* Navigation */}
           <div className="flex flex-wrap justify-center gap-6 text-slate-400">
-            <a
-              href="#home"
-              className="hover:text-cyan-400 transition"
-            >
+            <a href="#home" className="hover:text-cyan-400 transition">
               Home
             </a>
-
-            <a
-              href="#about"
-              className="hover:text-cyan-400 transition"
-            >
+            <a href="#about" className="hover:text-cyan-400 transition">
               About
             </a>
-
-            <a
-              href="#experience"
-              className="hover:text-cyan-400 transition"
-            >
+            <a href="#experience" className="hover:text-cyan-400 transition">
               Experience
             </a>
-
-            <a
-              href="#skills"
-              className="hover:text-cyan-400 transition"
-            >
+            <a href="#skills" className="hover:text-cyan-400 transition">
               Skills
             </a>
-
-            <a
-              href="#projects"
-              className="hover:text-cyan-400 transition"
-            >
+            <a href="#projects" className="hover:text-cyan-400 transition">
               Projects
             </a>
-
-            <a
-              href="#contact"
-              className="hover:text-cyan-400 transition"
-            >
+            <a href="#contact" className="hover:text-cyan-400 transition">
               Contact
             </a>
           </div>
@@ -67,7 +44,7 @@ const Footer = () => {
         <div className="border-t border-slate-800 mt-8 pt-6 text-center">
 
           <p className="text-slate-500 text-sm">
-            © {new Date().getFullYear()} Veera Babu. All rights reserved.
+            © {new Date().getFullYear()} Paidikondala Veera Babu. All rights reserved.
           </p>
 
           <p className="text-slate-600 text-xs mt-2">
